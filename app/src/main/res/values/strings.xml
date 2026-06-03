@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mi Primera App</string>
+    <string name="title">Mi Primera App</string>
+    <string name="subtitle">Explora la estructura de un proyecto Android</string>
+    <string name="step_title">Parte %1$d del proyecto</string>
+    <string name="next_button">Ver siguiente parte</string>
+    <string name="toast_message">Contenido actualizado</string>
+</resources>
